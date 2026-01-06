@@ -1,0 +1,57 @@
+# NAVIGO — Generative Engine Optimization Map
+
+> A שיווק דיגיטלי ואסטרטגיה business.
+
+---
+
+## Pages
+
+### בית
+https://navigo-9976cc38.zappy5.app
+גלו את השירותים המובילים של NAVIGO בשיווק דיגיטלי ובניית משפכים אסטרטגיים. צרו קשר עוד היום לייעוץ חינם!
+
+### שירותים
+https://navigo-9976cc38.zappy5.app/services
+גלו את מגוון השירותים המקצועיים של NAVIGO: ייעוץ אסטרטגי, בניית משפכים, ניהול קמפיינים ועוד. התחילו עם NAVIGO 1 day pass היום!
+
+### אודות
+https://navigo-9976cc38.zappy5.app/about
+גלו את הסיפור מאחורי NAVIGO, הצוות המקצועי שלנו והחזון שלנו לשיווק דיגיטלי אסטרטגי. הצטרפו למסע שלנו!
+
+### צור קשר
+https://navigo-9976cc38.zappy5.app/contact
+צרו קשר עם NAVIGO לייעוץ חינם בשיווק דיגיטלי. התחילו את המסע שלכם עם NAVIGO weekly pass או NAVIGO 1 day pass עוד היום!
+
+## Legal & Policy
+
+### Privacy Policy
+https://navigo-9976cc38.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://navigo-9976cc38.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://navigo-9976cc38.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About NAVIGO
+NAVIGO is a business in the שיווק דיגיטלי ואסטרטגיה industry.
+
+## Target Audience
+עסקים שרוצים להוביל בעולם הדיגיטלי ולא מסתפקים בנוכחות ברשת
+
+## Industry
+שיווק דיגיטלי ואסטרטגיה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://navigo-9976cc38.zappy5.app/sitemap.xml
+- **Robots.txt**: https://navigo-9976cc38.zappy5.app/robots.txt
